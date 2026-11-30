@@ -1,0 +1,3 @@
+# Crawlers may fetch the page so that they read its noindex tag and keep it out of results.
+User-agent: *
+Disallow:
